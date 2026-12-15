@@ -1,0 +1,37 @@
+<svg width="310.3501" height="89.5408" xmlns="http://www.w3.org/2000/svg" viewBox="7837.6499 1715.4297 310.3501 89.5408" fill="none" preserveAspectRatio="none"><defs><linearGradient id="paint210_linear_432_531" x1="7929.33" y1="1774.13" x2="7907.3" y2="1733.67" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5000" />
+<stop offset="0.23" stop-color="#F9B5D6" />
+<stop offset="0.43" stop-color="#CAFF00" />
+<stop offset="0.67" stop-color="#00F530" />
+<stop offset="1" stop-color="#4433FF" />
+</linearGradient>
+<linearGradient id="paint213_linear_432_531" x1="8086.58" y1="1774.13" x2="8064.55" y2="1733.67" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5000" />
+<stop offset="0.23" stop-color="#F9B5D6" />
+<stop offset="0.43" stop-color="#CAFF00" />
+<stop offset="0.67" stop-color="#00F530" />
+<stop offset="1" stop-color="#4433FF" />
+</linearGradient>
+<linearGradient id="paint217_linear_432_531" x1="8157.45" y1="1740.19" x2="8135.42" y2="1699.74" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5000" />
+<stop offset="0.23" stop-color="#F9B5D6" />
+<stop offset="0.43" stop-color="#CAFF00" />
+<stop offset="0.67" stop-color="#00F530" />
+<stop offset="1" stop-color="#4433FF" />
+</linearGradient>
+</defs><g><path d="M7839.65 1797.6C7879.84 1815.03 7909.93 1787.18 7917.88 1755C7876.16 1744.95 7846.27 1754.68 7839.65 1797.6Z" fill="url(#paint210_linear_432_531)" />
+<mask id="stroke65_432_531" fill="white">
+<path d="M7839.65 1797.6C7879.84 1815.03 7909.93 1787.18 7917.88 1755C7876.16 1744.95 7846.27 1754.68 7839.65 1797.6Z" />
+</mask>
+<path d="M7839.65 1797.6C7879.84 1815.03 7909.93 1787.18 7917.88 1755C7876.16 1744.95 7846.27 1754.68 7839.65 1797.6Z" stroke-width="8" stroke="#4433FF" mask="url(#stroke65_432_531)" />
+</g><g><path d="M7996.9 1797.6C8037.09 1815.03 8067.18 1787.18 8075.13 1755C8033.4 1744.95 8003.51 1754.68 7996.9 1797.6Z" fill="url(#paint213_linear_432_531)" />
+<mask id="stroke68_432_531" fill="white">
+<path d="M7996.9 1797.6C8037.09 1815.03 8067.18 1787.18 8075.13 1755C8033.4 1744.95 8003.51 1754.68 7996.9 1797.6Z" />
+</mask>
+<path d="M7996.9 1797.6C8037.09 1815.03 8067.18 1787.18 8075.13 1755C8033.4 1744.95 8003.51 1754.68 7996.9 1797.6Z" stroke-width="8" stroke="#4433FF" mask="url(#stroke68_432_531)" />
+</g><g><path d="M8067.77 1763.66C8107.96 1781.09 8138.06 1753.24 8146 1721.06C8104.28 1711.02 8074.39 1720.74 8067.77 1763.66Z" fill="url(#paint217_linear_432_531)" />
+<mask id="stroke71_432_531" fill="white">
+<path d="M8067.77 1763.66C8107.96 1781.09 8138.06 1753.24 8146 1721.06C8104.28 1711.02 8074.39 1720.74 8067.77 1763.66Z" />
+</mask>
+<path d="M8067.77 1763.66C8107.96 1781.09 8138.06 1753.24 8146 1721.06C8104.28 1711.02 8074.39 1720.74 8067.77 1763.66Z" stroke-width="8" stroke="#4433FF" mask="url(#stroke71_432_531)" />
+</g></svg>

@@ -1,0 +1,25 @@
+<svg width="375" height="690" xmlns="http://www.w3.org/2000/svg" viewBox="7738 1130 375 690" fill="none" preserveAspectRatio="none"><defs><filter id="filter112_d_432_531" x="7990.58" y="1641.89" width="66.4366" height="97.7904" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dx="-11.3135" dy="-3.01694" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_432_531" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_432_531" result="shape" />
+</filter>
+<filter id="filter113_d_432_531" x="7827.42" y="1639.54" width="179.984" height="110.438" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dx="-10" dy="4" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_432_531" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_432_531" result="shape" />
+</filter>
+</defs><g filter="url(#filter112_d_432_531)">
+<path d="M8052.19 1649.5C8054.22 1687.83 8043.44 1706.41 8006.48 1735.09" stroke-width="9.18063" stroke-linecap="round" stroke="#CAFF01" />
+</g>
+<g filter="url(#filter113_d_432_531)">
+<path d="M8007.23 1729.63C7988.57 1678.29 7979.21 1671.75 7937.87 1639.54L7903.99 1649.9V1667.04L7855.76 1734.41C7848.39 1727.77 7837.89 1729.49 7837.42 1745.97H7862.93L7910.37 1677.41C7911.78 1703.63 7916.76 1721.56 7951.02 1735.21H7925.11H7901.2C7907.04 1725.56 7900.52 1718.79 7888.44 1722.45V1745.97H7994.47C8005.38 1744.08 8008.18 1740.51 8007.23 1729.63Z" fill="#CAFF01" />
+</g>
+</svg>

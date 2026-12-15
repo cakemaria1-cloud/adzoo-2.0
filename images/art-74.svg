@@ -1,0 +1,25 @@
+<svg width="291.1349" height="254.4614" xmlns="http://www.w3.org/2000/svg" viewBox="566.598 5602.5737 291.1349 254.4614" fill="none" preserveAspectRatio="none"><defs><filter id="filter63_d_432_531" x="-55%" y="-55%" width="210%" height="210%" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dx="-30" dy="4" />
+<feGaussianBlur stdDeviation="2" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_432_531" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_432_531" result="shape" />
+</filter>
+<linearGradient id="paint134_linear_432_531" x1="594.113" y1="5714.97" x2="672.401" y2="5617.13" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5000" />
+<stop offset="0.23" stop-color="#F9B5D6" />
+<stop offset="0.4245" stop-color="#CAFF00" />
+<stop offset="0.67" stop-color="#00F530" />
+<stop offset="1" stop-color="#4433FF" />
+</linearGradient>
+</defs><g filter="url(#filter63_d_432_531)">
+<g><path d="M815.733 5806.61C814.552 5678.27 704.184 5630.89 608.598 5647.91C631.371 5771.55 692.973 5839.99 815.733 5806.61Z" fill="url(#paint134_linear_432_531)" />
+<mask id="stroke3_432_531" fill="white">
+<path d="M815.733 5806.61C814.552 5678.27 704.184 5630.89 608.598 5647.91C631.371 5771.55 692.973 5839.99 815.733 5806.61Z" />
+</mask>
+<path d="M815.733 5806.61C814.552 5678.27 704.184 5630.89 608.598 5647.91C631.371 5771.55 692.973 5839.99 815.733 5806.61Z" stroke-width="30" stroke="#4433FF" mask="url(#stroke3_432_531)" />
+</g></g>
+</svg>
