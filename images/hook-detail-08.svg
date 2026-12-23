@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none"><defs><radialGradient id="paint163_radial_432_531" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7356.33 1821.21) scale(74.1235)">
+<stop stop-color="#FF74CD"/>
+<stop offset="0.5" stop-color="#FF5000"/>
+<stop offset="1" stop-color="#CAFF00"/>
+</radialGradient>
+<filter id="filter81_d_432_531" x="7278.63" y="1747.09" width="151.827" height="155.412" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-3.58085" dy="7.16169"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_432_531"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_432_531" result="shape"/>
+</filter>
+<g id="part-1"><path d="M7356.33 1463.3V1829.24C7356.33 1869.23 7370.3 1918.06 7398.23 1918.06C7426.16 1918.06 7440.13 1903.06 7440.13 1873.07" stroke-width="32.2276" stroke="transparent"/>
+<path d="M7356.33 1463.3V1829.24C7356.33 1869.23 7370.3 1918.06 7398.23 1918.06C7426.16 1918.06 7440.13 1903.06 7440.13 1873.07" stroke-width="6.44552" stroke="#CAFF00"/>
+<g filter="url(#filter81_d_432_531)">
+<path d="M7356.33 1895.33C7397.27 1895.33 7430.46 1862.15 7430.46 1821.21C7430.46 1780.27 7397.27 1747.09 7356.33 1747.09C7315.4 1747.09 7282.21 1780.27 7282.21 1821.21C7282.21 1862.15 7315.4 1895.33 7356.33 1895.33Z" fill="url(#paint163_radial_432_531)"/>
+</g>
+</g></defs></svg>

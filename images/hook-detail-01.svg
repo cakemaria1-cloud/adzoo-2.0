@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none"><defs><filter id="filter102_d_432_531" x="7746.07" y="1229.4" width="132.408" height="135.535" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-3.12283" dy="6.24566"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_432_531"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_432_531" result="shape"/>
+</filter>
+<radialGradient id="paint221_radial_432_531" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7813.84 1294.04) scale(64.6426)">
+<stop stop-color="#FF74CD"/>
+<stop offset="0.5" stop-color="#FF5000"/>
+<stop offset="1" stop-color="#CAFF00"/>
+</radialGradient>
+<g id="part-1"><path d="M7813.84 1157.11V1322.15C7813.84 1359.62 7826.02 1378.36 7850.38 1378.36C7874.73 1378.36 7886.91 1364.31 7886.91 1336.2" stroke-width="28.1055" stroke="transparent"/>
+<path d="M7813.84 1157.11V1322.15C7813.84 1359.62 7826.02 1378.36 7850.38 1378.36C7874.73 1378.36 7886.91 1364.31 7886.91 1336.2" stroke-width="5.6211" stroke="#CAFF00"/>
+<g filter="url(#filter102_d_432_531)">
+<path d="M7813.84 1358.68C7849.54 1358.68 7878.48 1329.74 7878.48 1294.04C7878.48 1258.34 7849.54 1229.4 7813.84 1229.4C7778.14 1229.4 7749.2 1258.34 7749.2 1294.04C7749.2 1329.74 7778.14 1358.68 7813.84 1358.68Z" fill="url(#paint221_radial_432_531)"/>
+</g>
+</g></defs></svg>

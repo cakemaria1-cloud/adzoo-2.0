@@ -1,0 +1,109 @@
+/* Координаты мыши по зонам каждого экрана */
+@media (hover: hover) {
+
+    .pupil {
+        --dx: clamp(-1, (var(--x, var(--cx)) - var(--cx)) / 28, 1);
+        --dy: clamp(-1, (var(--y, var(--cy)) - var(--cy)) / 32, 1);
+        --vertical: max(var(--dy), -1 * var(--dy));
+        transform: translate(calc(100% * var(--dx)), calc(22% * var(--dy))) scaleY(calc(.86 - .54 * var(--vertical)));
+        transition: transform 0.286s ease-out;
+    }
+    .snake__reptile1 {
+        transform: translate(calc(14% * var(--dx)), calc(13% * var(--dy))) rotate(34deg) scaleY(calc(.8 - .48 * var(--vertical))) rotate(-34deg);
+    }
+    .center {
+        transform: translate(calc(62% * var(--dx)), calc(55% * var(--dy)));
+    }
+}
+
+@media (min-width: 600px) {
+    .intro__eye1 { --cx: 18.68; --cy: 36.22; }
+    .intro__eye2 { --cx: 25.13; --cy: 36.22; }
+    .intro__eye3 { --cx: 71.74; --cy: 36.30; }
+    .intro__eye4 { --cx: 74.83; --cy: 36.30; }
+    .intro__eye5 { --cx: 14.96; --cy: 74.24; }
+    .intro__eye6 { --cx: 18.68; --cy: 74.24; }
+    .intro__eye7 { --cx: 77.08; --cy: 77.11; }
+    .intro__eye8 { --cx: 81.54; --cy: 77.11; }
+    .snake__reptile1 { --cx: 15.27; --cy: 74.05; }
+    .lion__cat1 { --cx: 21.69; --cy: 60.21; }
+    .lion__cat2 { --cx: 32.48; --cy: 60.21; }
+    .final__flower { --cx: 50.54; --cy: 47.93; }
+
+
+
+
+
+    .lion:has(.hit-hook1:hover) .lion__hook1 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook1:hover) .lion__hook1 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+    .lion:has(.hit-hook2:hover) .lion__hook2 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook2:hover) .lion__hook2 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+    .lion:has(.hit-hook3:hover) .lion__hook3 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook3:hover) .lion__hook3 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+
+
+}
+
+@media (min-width: 403px) and (max-width: 599px) {
+    .intro__eye1 { --cx: 33.89; --cy: 23.04; }
+    .intro__eye2 { --cx: 42.20; --cy: 23.04; }
+    .intro__eye3 { --cx: 76.49; --cy: 25.89; }
+    .intro__eye4 { --cx: 84.81; --cy: 25.89; }
+    .intro__eye5 { --cx: 31.38; --cy: 34.52; }
+    .intro__eye6 { --cx: 68.44; --cy: 34.52; }
+    .intro__eye7 { --cx: 47.56; --cy: 68.15; }
+    .intro__eye8 { --cx: 56.76; --cy: 68.15; }
+    .intro__eye9 { --cx: 18.77; --cy: 75.50; }
+    .intro__eye10 { --cx: 33.54; --cy: 75.50; }
+    .intro__eye11 { --cx: 67.59; --cy: 79.83; }
+    .intro__eye12 { --cx: 80.37; --cy: 79.83; }
+    .snake__reptile1 { --cx: 22.00; --cy: 83.31; }
+    .lion__cat1 { --cx: 28.48; --cy: 63.83; }
+    .lion__cat2 { --cx: 39.27; --cy: 63.83; }
+    .final__flower { --cx: 49.90; --cy: 56.04; }
+
+
+
+
+
+
+.lion:has(.hit-hook1:hover) .lion__hook1 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook1:hover) .lion__hook1 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+    .lion:has(.hit-hook2:hover) .lion__hook2 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook2:hover) .lion__hook2 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+    .lion:has(.hit-hook3:hover) .lion__hook3 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook3:hover) .lion__hook3 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+
+
+}
+
+@media (max-width: 402px) {
+    .intro__eye1 { --cx: 76.45; --cy: 26.47; }
+    .intro__eye2 { --cx: 84.76; --cy: 26.47; }
+    .intro__eye3 { --cx: 31.33; --cy: 35.29; }
+    .intro__eye4 { --cx: 68.39; --cy: 35.29; }
+    .intro__eye5 { --cx: 18.72; --cy: 77.18; }
+    .intro__eye6 { --cx: 33.49; --cy: 77.18; }
+    .intro__eye7 { --cx: 67.54; --cy: 81.61; }
+    .intro__eye8 { --cx: 80.32; --cy: 81.61; }
+    .snake__reptile1 { --cx: 21.27; --cy: 84.77; }
+    .lion__cat1 { --cx: 28.95; --cy: 66.64; }
+    .lion__cat2 { --cx: 38.81; --cy: 66.64; }
+    .final__flower { --cx: 50.76; --cy: 56.70; }
+
+
+
+
+
+
+
+.lion:has(.hit-hook1:hover) .lion__hook1 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook1:hover) .lion__hook1 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+    .lion:has(.hit-hook2:hover) .lion__hook2 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook2:hover) .lion__hook2 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+    .lion:has(.hit-hook3:hover) .lion__hook3 { transform: translateY(-10%) rotate(-3deg); }
+    .lion:has(.hit-hook3:hover) .lion__hook3 :is(img, .adz-live) { opacity: 1; transform: rotate(9deg); }
+
+
+}
+
