@@ -1,0 +1,2 @@
+# CSS modules are project source code, not vendor or generated build output.
+stylesheet/*.css linguist-language=CSS linguist-detectable=true linguist-vendored=false linguist-generated=false
