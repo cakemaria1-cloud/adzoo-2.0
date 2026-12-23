@@ -1429,34 +1429,25 @@ section:has(.hit-grid > i:nth-child(n+31):nth-child(-n+36):hover) { --y: 91.667;
     transform: none;
 }
 
-/* Клик включает быстрое вращение; повторный клик возвращает обычную скорость. */
+/* Цветы: быстрое вращение и ускорение без дополнительных элементов. */
 .final .bloom {
     z-index: 5;
     border-radius: 50%;
     cursor: pointer;
-    animation-duration: 16s, 4s;
+    animation-duration: 6s, 1.6s;
 }
-.bloom-toggle {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    margin: 0;
-    opacity: 0;
-    cursor: pointer;
-    touch-action: manipulation;
-}
-.final .bloom:has(.bloom-toggle:checked),
-.final .bloom:active {
+.final .bloom:hover, .final .bloom:active, .final .bloom:focus {
     animation-play-state: running, running;
 }
-.final .bloom:has(.bloom-toggle:focus-visible) {
+.final .bloom:focus-visible {
     outline: 3px solid #211E20;
     outline-offset: 3px;
 }
 
-/* Отсекаем только выход крючков выше нижнего края объявления на широком макете.
-   Граница остаётся неподвижной при подъёме и повороте крючков. */
-@media (min-width: 600px) {
-    .lion { clip-path: inset(-11.5% -100% -100% -100%); }
+/* Крючки начинаются под белой полосой и не пересекают объявление. */
+.lion__hooks {
+    inset: 0;
+    pointer-events: none;
+    clip-path: polygon(-100% 4%, 0 4%, 100% 0, 200% 0, 200% 200%, -100% 200%);
 }
+.lion__hooks .hook { position: absolute; }
