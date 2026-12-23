@@ -1432,7 +1432,6 @@ section:has(.hit-grid > i:nth-child(n+31):nth-child(-n+36):hover) { --y: 91.667;
 /* Цветы: быстрое вращение и ускорение без дополнительных элементов. */
 .final .bloom {
     z-index: 5;
-    border-radius: 50%;
     cursor: pointer;
     animation-duration: 6s, 1.6s;
 }
