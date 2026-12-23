@@ -31,9 +31,7 @@
 .adz-bg-1680 { display: block; }
 @media (max-width: 599px) { .adz-bg-1680 { display: none; } .adz-bg-430 { display: block; } }
 @media (max-width: 402px) { .adz-bg-430 { display: none; } .adz-bg-375 { display: block; } }
-.adz-dot { animation: adz-dot-fade 4.8s steps(1, end) infinite; }
-.adz-phase-1 { animation-delay: -2.4s; }
-@keyframes adz-dot-fade { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.adz-dot { opacity: 1; }
 .adz-word-grow, .adz-word-pulse { transform-box: fill-box; transform-origin: center; }
 .adz-word-grow { transition: transform .28s ease-out; }
 .poster:has(.ad-word-hit:hover) .adz-word-grow { transform: scale(1.075); }
