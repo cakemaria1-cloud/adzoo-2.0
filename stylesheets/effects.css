@@ -105,10 +105,6 @@ section:has(.hit-grid > i:nth-child(n+31):nth-child(-n+36):hover) { --y: 91.667;
 .lion:has(.hit-digits9:hover) .lion__digits9 .row-track { animation-play-state:running,running; }
 .lion:has(.hit-mane:hover) .lion__mane { animation-play-state:running,running; }
 .final:has(.hit-answer:hover) .final__answer .row-track { animation-play-state:running,running; }
-.final:has(.hit-bloom1:hover) .final__bloom1 { animation-play-state:running,running; }
-.final:has(.hit-bloom2:hover) .final__bloom2 { animation-play-state:running,running; }
-.final:has(.hit-bloom3:hover) .final__bloom3 { animation-play-state:running,running; }
-.final:has(.hit-bloom4:hover) .final__bloom4 { animation-play-state:running,running; }
 .final:has(.hit-watch:hover) .final__watch .row-track { animation-play-state:running,running; }
 .lion:has(.petal:hover) .lion__mane { animation-play-state:running,running; }
 @media (min-width:600px) {
@@ -1423,3 +1419,44 @@ section:has(.hit-grid > i:nth-child(n+31):nth-child(-n+36):hover) { --y: 91.667;
 .ad-word-hit { position:absolute; z-index:8; }
 @media (hover:none){.ad-hit,.ad-word-hit{pointer-events:none}}
 @media (prefers-reduced-motion:reduce){.poster *,.poster *::before,.poster *::after{animation:none!important;transition:none!important}.ad-hit,.ad-word-hit,.hit-grid{pointer-events:none}.poster:has(.ad-word-hit:hover) .adz-word-grow{transform:none}}
+
+/* Интерактивность ADZOO: ускорение без JavaScript. */
+.lion__mane { animation-duration: 16s, 3.2s; }
+.lion:has(.hit-mane:hover, .petal:hover) .lion__mane {
+    animation-play-state: running, running;
+}
+.lion:has(.hit-mane:hover, .petal:hover) .pupil {
+    transform: none;
+}
+
+/* Клик включает быстрое вращение; повторный клик возвращает обычную скорость. */
+.final .bloom {
+    z-index: 5;
+    border-radius: 50%;
+    cursor: pointer;
+    animation-duration: 16s, 4s;
+}
+.bloom-toggle {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+.final .bloom:has(.bloom-toggle:checked),
+.final .bloom:active {
+    animation-play-state: running, running;
+}
+.final .bloom:has(.bloom-toggle:focus-visible) {
+    outline: 3px solid #211E20;
+    outline-offset: 3px;
+}
+
+/* Отсекаем только выход крючков выше нижнего края объявления на широком макете.
+   Граница остаётся неподвижной при подъёме и повороте крючков. */
+@media (min-width: 600px) {
+    .lion { clip-path: inset(-11.5% -100% -100% -100%); }
+}
