@@ -11,7 +11,14 @@ ADZOO — интерактивный веб-плакат, посвящённый
 ## Структура проекта
 
 - `index.html` — структура веб-плаката.
-- `style.css` — визуальное оформление, адаптивность, анимации и интерактивные элементы.
+- `stylesheets/style.css` — подключение таблиц стилей.
+- `stylesheets/reset.css` — сброс базовых отступов.
+- `stylesheets/fonts.css` — подключение шрифта.
+- `stylesheets/layout.css` — композиция и расположение элементов.
+- `stylesheets/animation.css` — ключевые кадры и движение.
+- `stylesheets/adaptive.css` — адаптивные размеры.
+- `stylesheets/interaction.css` — реакции на наведение.
+- `stylesheets/effects.css` — эффекты последнего экрана и пластика языка змеи.
 - `images/` — векторные иллюстрации.
 - `fonts/` — шрифт Unbounded.
 

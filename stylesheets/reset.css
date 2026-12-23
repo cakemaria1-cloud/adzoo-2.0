@@ -1,0 +1,5 @@
+/* Базовая композиция */
+* { box-sizing: border-box; }
+body, section, div, h1, p { margin: 0; padding: 0; }
+img { display: block; }
+
