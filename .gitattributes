@@ -1,2 +1,3 @@
-# CSS modules are project source code, not vendor or generated build output.
-stylesheet/*.css linguist-language=CSS linguist-detectable=true linguist-vendored=false linguist-generated=false
+# Identify text source files and preserve normal line endings.
+* text=auto
+*.css linguist-language=CSS linguist-detectable -linguist-generated -linguist-vendored

@@ -1,7 +1,0 @@
-/* Стили плаката: порядок подключения важен. */
-@import "fonts.css";
-@import "layout.css";
-@import "animation.css";
-@import "adaptive.css";
-@import "interaction.css";
-@import "effects.css";
